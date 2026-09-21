@@ -57,19 +57,3 @@ The application supports five content types:
 No installation needed. Open the **[live demo](https://api-content-explorer.netlify.app/)** in any modern desktop browser.
 
 ---
-
-## ⚠️ Important: The `HostedStuffs` Folder
-
-Most folders in this repository are standard parts of the Unity project. The one exception is **`HostedStuffs/`**.
-
-This folder is **not used by Unity directly**. Instead, it holds the remote files the application fetches at runtime:
-
-- Text files
-- Images
-- Videos
-- Audio
-- 3D models
-
-Because it lives in a public GitHub repository, each file is reachable through a raw GitHub URL. The application requests these URLs as remote endpoints, downloads the files, and converts them into Unity content while running. In other words, this folder acts as the "server" side of the demo.
-
-> 📝 **Note:** If you move, rename, or delete files in `HostedStuffs/`, the matching URLs in the project will break and that content will fail to load.
