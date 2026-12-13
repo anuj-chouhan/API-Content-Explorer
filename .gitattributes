@@ -1,0 +1,4 @@
+# Third-party shaders and WebGL build output, so GitHub reports the project language as C#
+"Assets/TextMesh Pro/**" linguist-vendored
+"Final Build/**" linguist-generated
+ProjectBuild/** linguist-generated
